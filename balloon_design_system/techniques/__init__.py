@@ -1,0 +1,1 @@
+"""Technique strategy implementations."""
